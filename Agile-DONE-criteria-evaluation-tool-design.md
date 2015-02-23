@@ -1,5 +1,7 @@
 The page walks you through the implementation details of the tool. to learn more about the tool visit https://github.com/abhijeetd/Agile-done-criteria-evaluator
 
+**Note:** The tool is based on **[Pluggable service framework](https://github.com/abhijeetd/Pluggable-service-framework)**
+
 ### Logical view
 ![Alt text](https://github.com/abhijeetd/Agile-done-criteria-evaluator/blob/master/DoneEvaluator/DoneEvaluator/Documentation/ServiceCenter-logicalview.png?raw=true "Logical view of DONE criteria evaluation tool")
 
